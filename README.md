@@ -22,6 +22,6 @@ A C11 executable reads physical memory once a second and serves a bilingual dash
 
 ### More projects
 
-- **[BookEasy](https://github.com/Benjamin-1Fisher/BookEasy)** · A customer picks a service and sees appointment times that fit its duration and the business's opening hours. [Explore the booking page](https://bookeasy-v2.vercel.app/b/barber-demo)
+- **[BookEasy](https://github.com/Benjamin-1Fisher/BookEasy)** · Hebrew appointment booking for small businesses. [Visit BookEasy at RABEN](https://www.raben.co.il/bookeasy/) · [Barbershop demo](https://www.raben.co.il/assets/projects/bookeasy/demo/) · [Car wash demo](https://www.raben.co.il/bookeasy/wash/)
 - **[GearGuard](https://github.com/Benjamin-1Fisher/GearGuard)** · A React hackathon project that helps event teams track missing equipment before closing an event.
 - **[Task Manager](https://github.com/Benjamin-1Fisher/task-manager-python)** · A Tkinter desktop app and Python CLI share a single JSON task list.
